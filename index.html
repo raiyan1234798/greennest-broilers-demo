@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GreenNest Broilers — Z3CONNECT</title>
+<meta name="description" content="Smart Farm. Better Growth. Higher Profit. Broiler trading & poultry ERP demo by Z3CONNECT.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<div id="login" class="login"><div class="login-card">
+<div class="logo">🌿</div><h1>GreenNest Broilers</h1>
+<p class="tag">Smart Farm. Better Growth. Higher Profit.</p>
+<p class="muted">Broiler purchase, billing, cash, outstanding, statements &amp; reports — one clean workspace.</p>
+<button class="btn primary big" onclick="enterApp()">Enter Demo Dashboard →</button>
+<button class="btn big" onclick="enterApp();startTour()">▶ Start Guided Tour</button>
+<p class="demo-badge">DEMO · Sample data only</p><p class="brand">Developed by <b>Z3CONNECT</b></p>
+</div></div>
+<div id="app" class="app hidden">
+<aside id="sidebar">
+ <div class="side-logo"><span class="logo-sm">🌿</span><div><b>GreenNest</b><small>Broilers · Z3CONNECT</small></div><button class="icon-btn only-mobile" onclick="toggleSidebar(false)">✕</button></div>
+ <nav id="nav"></nav>
+ <div class="side-foot"><span class="pill demo">DEMO</span> Sample data<br><b>Z3CONNECT</b></div>
+</aside>
+<div class="scrim" id="scrim" onclick="toggleSidebar(false)"></div>
+<div class="main">
+ <header class="topbar">
+  <button class="icon-btn" onclick="toggleSidebar(true)" aria-label="Menu">☰</button>
+  <button class="search-btn" onclick="openSearch()">🔍 <span>Search…</span><kbd>/</kbd></button>
+  <div class="spacer"></div>
+  <span class="pill demo">DEMO</span><span id="todayDate" class="muted date"></span>
+  <button class="btn small" onclick="startTour()">▶ Guided tour</button>
+  <button class="icon-btn" onclick="openHelp()" aria-label="Help">?</button>
+  <button class="icon-btn" onclick="toggleTheme()" aria-label="Theme">🌙</button>
+  <div class="profile"><div class="avatar">G</div><div class="pinfo"><b>GreenNest</b><small>Admin</small></div></div>
+ </header>
+ <main id="page"></main>
+ <footer class="foot">GreenNest Broilers · Smart Farm. Better Growth. Higher Profit. · <b>Z3CONNECT</b> · DEMO sample data</footer>
+</div>
+<nav class="bottom-nav" id="bottomNav"></nav>
+</div>
+<div id="modal" class="modal hidden"><div class="modal-card"><div class="modal-head"><h3 id="modalTitle"></h3><button class="icon-btn" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
+<div id="toast" class="toast hidden"></div>
+<div id="tour" class="tour hidden"></div>
+<script src="script.js"></script>
+</body></html>
